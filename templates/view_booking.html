@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>View Bookings | Admin</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+<div class="logo">Admin Panel</div>
+
+<nav>
+<a href="/admin">Dashboard</a>
+<a href="/logout">Logout</a>
+</nav>
+</header>
+
+<section class="admin-container">
+
+<h1 class="admin-title">Bookings for "{{ event_name }}"</h1>
+
+{% if bookings %}
+
+<div class="table-container">
+
+<table class="admin-table">
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Mobile</th>
+<th>Address</th>
+<th>Date</th>
+<th>Guests</th>
+</tr>
+</thead>
+
+<tbody>
+
+{% for booking in bookings %}
+
+<tr>
+<td>{{ booking['id'] }}</td>
+<td>{{ booking['name'] }}</td>
+<td>{{ booking['mobile'] }}</td>
+<td>{{ booking['address'] }}</td>
+<td>{{ booking['date'] }}</td>
+<td>{{ booking['guests'] }}</td>
+</tr>
+
+{% endfor %}
+
+</tbody>
+
+</table>
+
+</div>
+
+{% else %}
+
+<div class="empty-state">
+<h2>No Bookings Found</h2>
+<p>No users have booked this event yet.</p>
+</div>
+
+{% endif %}
+
+</section>
+
+<footer>
+<p>© 2026 SV Events Planner | Admin Panel</p>
+</footer>
+
+</body>
+</html>

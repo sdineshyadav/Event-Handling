@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book Event | SV Events Planner</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/854/854878.png">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+
+<div class="logo">SV Events Planner</div>
+
+<nav>
+
+<a href="/">Home</a>
+<a href="/events">Events</a>
+
+</nav>
+
+</header>
+
+
+<!-- BOOKING SECTION -->
+
+<section class="booking-container">
+
+<div class="booking-card">
+
+
+<!-- EVENT DETAILS -->
+
+<div class="event-preview">
+
+<img src="{{ event['image'] }}" alt="{{ event['name'] }}">
+
+<h2>{{ event['name'] }}</h2>
+
+<p>{{ event['description'] }}</p>
+
+<h3 class="price">Price: ₹{{ event['price'] }}</h3>
+
+</div>
+
+
+<!-- BOOKING FORM -->
+
+<div class="booking-form">
+
+<h2>Book Your Event</h2>
+
+<form action="/confirm" method="POST">
+
+<input type="hidden" name="event" value="{{ event['name'] }}">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="tel" name="mobile" placeholder="Mobile Number" required>
+
+<input type="text" name="address" placeholder="Event Address" required>
+
+<input type="date" name="date" required>
+
+<input type="number" name="guests" placeholder="Number of Guests">
+
+<button type="submit" class="book-btn">Confirm Booking</button>
+
+</form>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 SV Events Planner | All Rights Reserved</p>
+
+</footer>
+
+</body>
+
+</html>

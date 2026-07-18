@@ -1,0 +1,467 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f5f5;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#111;
+color: white;
+flex-wrap:wrap;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+}
+
+.navbar nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+.navbar nav a:hover{
+color:#ff4b2b;
+}
+
+
+/* HERO */
+
+.hero{
+height:90vh;
+background:url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=1600");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+padding:12px 30px;
+background:#ff4b2b;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#ff2a00;
+}
+
+
+/* STATS */
+
+.stats{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:60px;
+background:white;
+flex-wrap:wrap;
+}
+
+.stat-box{
+text-align:center;
+}
+
+.stat-box h2{
+font-size:32px;
+color:#ff4b2b;
+}
+
+
+/* FEATURES */
+
+.features{
+padding:80px 40px;
+text-align:center;
+}
+
+.features h2{
+margin-bottom:40px;
+font-size:32px;
+}
+
+.feature-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.feature-card{
+background:white;
+padding:30px;
+width:220px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+}
+
+
+/* POPULAR EVENTS */
+
+.preview{
+padding:80px 40px;
+text-align:center;
+}
+
+.preview-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.preview-card{
+width:220px;
+background:white;
+border-radius:10px;
+box-shadow:0 6px 20px rgba(0,0,0,0.2);
+overflow:hidden;
+transition:0.3s;
+}
+
+.preview-card:hover{
+transform:translateY(-10px);
+}
+
+.preview-card img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+.preview-card h3{
+padding:15px;
+}
+
+
+/* EVENTS PAGE */
+
+.events-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+padding:50px 80px;
+}
+
+.event-card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 6px 20px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.event-card:hover{
+transform:translateY(-10px);
+}
+
+.event-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.event-info{
+padding:20px;
+text-align:center;
+}
+
+.event-info p{
+font-size:14px;
+color:#555;
+margin-bottom:15px;
+}
+
+.event-footer{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.price{
+font-size:18px;
+font-weight:bold;
+color:#ff4b2b;
+}
+
+
+/* BUTTON */
+
+.book-btn{
+display:inline-block;
+background:#ff4b2b;
+color:white;
+padding:10px 18px;
+border-radius:6px;
+text-decoration:none;
+border:none;
+cursor:pointer;
+transition:0.3s;
+}
+
+.book-btn:hover{
+background:#ff2a00;
+}
+
+
+/* BOOKING PAGE */
+
+.booking-container{
+display:flex;
+justify-content:center;
+padding:80px 20px;
+background:#f5f5f5;
+}
+
+.booking-card{
+display:flex;
+flex-wrap:wrap;
+max-width:900px;
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 30px rgba(0,0,0,0.2);
+}
+
+.event-preview{
+flex:1;
+padding:20px;
+text-align:center;
+background:#fafafa;
+}
+
+.event-preview img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.booking-form{
+flex:1;
+padding:40px;
+}
+
+.booking-form input{
+width:100%;
+padding:10px;
+margin-bottom:15px;
+border:1px solid #ddd;
+border-radius:5px;
+}
+
+
+/* CONFIRMATION PAGE */
+
+.confirmation-container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:80vh;
+background:#f5f5f5;
+}
+
+.confirmation-card{
+background:white;
+padding:40px 60px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 8px 30px rgba(0,0,0,0.2);
+max-width:500px;
+}
+
+.confirmation-card h1{
+margin-bottom:20px;
+color:#ff4b2b;
+}
+
+.confirmation-card p{
+margin-bottom:10px;
+color:#555;
+}
+
+
+/* LOGIN / REGISTER */
+
+.login-box{
+width:350px;
+margin:120px auto;
+padding:30px;
+background:white;
+text-align:center;
+border-radius:10px;
+box-shadow:0 6px 20px rgba(0,0,0,0.2);
+}
+
+.login-box input{
+width:90%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.login-box button{
+padding:10px 20px;
+background:#ff4b2b;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.login-box button:hover{
+background:#ff2a00;
+}
+
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+margin-top:40px;
+}
+
+.footer-container{
+display:flex;
+justify-content:space-around;
+flex-wrap:wrap;
+gap:20px;
+margin-bottom:20px;
+}
+
+.footer-container h3{
+margin-bottom:10px;
+}
+
+.copyright{
+text-align:center;
+font-size:14px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:768px){
+
+.navbar{
+padding:20px;
+}
+
+.hero h1{
+font-size:35px;
+}
+
+.stats{
+flex-direction:column;
+align-items:center;
+}
+
+.booking-card{
+flex-direction:column;
+}
+
+.events-container{
+padding:30px;
+}
+
+}
+
+.view-btn{
+background:#007bff;
+color:white;
+padding:5px 10px;
+border-radius:5px;
+text-decoration:none;
+}
+
+.view-btn:hover{
+background:#0056b3;
+}
+
+.admin-container{
+padding:60px;
+}
+
+.admin-title{
+text-align:center;
+margin-bottom:30px;
+}
+
+.table-container{
+overflow-x:auto;
+}
+
+.admin-table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 6px 20px rgba(0,0,0,0.15);
+border-radius:10px;
+overflow:hidden;
+}
+
+.admin-table th{
+background:#111;
+color:white;
+padding:15px;
+text-align:left;
+}
+
+.admin-table td{
+padding:12px;
+border-bottom:1px solid #eee;
+}
+
+.admin-table tr:hover{
+background:#f9f9f9;
+}
+
+.empty-state{
+text-align:center;
+padding:80px;
+background:white;
+border-radius:10px;
+box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
